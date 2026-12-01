@@ -45,7 +45,7 @@ for f in eps:
       <title>{html.escape(title)}</title>
       <description>{html.escape(desc)}</description>
       <enclosure url="{BASE}/episodes/{f}" length="{os.path.getsize(path)}" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-{stem}</guid>
+      <guid isPermaLink="false">morning-brief-{stem}-{os.path.getsize(path)}</guid>
       <pubDate>{format_datetime(day)}</pubDate>
       <itunes:duration>{duration(path)}</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
