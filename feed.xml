@@ -6,19 +6,19 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:39:42 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:33:19 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Morning Brief: Test episode</title>
-      <description>A short test to confirm the feed works.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-01.mp3" length="238317" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-01-238317</guid>
+      <title>Morning Brief: Tuesday, December 1</title>
+      <description>Stocks close a rough November on a tech-led rally as the ten-year yield nears five percent, with ISM, job openings and Nvidia on Capitol Hill in focus.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-01.mp3" length="4175517" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-01-4175517</guid>
       <pubDate>Tue, 01 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:00:29</itunes:duration>
+      <itunes:duration>00:11:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
