@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:04:57 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:05:16 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Friday, December 4</title>
+      <description>Tech futures slide on an OpenAI revenue report ahead of the November jobs report, with oil, Hormuz, Ukraine and the Fed in focus.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-04.mp3" length="4024749" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-04-4024749</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:11:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Thursday, December 3</title>
       <description>Futures slip as Hormuz fighting intensifies, bitcoin hits a two-year low, and markets await jobless claims, services data and Nvidia CEO Jensen Huang&#x27;s Senate testimony.</description>
