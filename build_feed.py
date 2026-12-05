@@ -1,8 +1,9 @@
 """Rebuild feed.xml from the MP3s in episodes/.
 
 Usage: python3 build_feed.py [keep_n]
-Keeps the newest `keep_n` episodes (default 14) and deletes older MP3s.
-Episode titles/descriptions come from episodes/<date>.txt if present.
+Keeps the newest `keep_n` episodes (default 42) and deletes older MP3s.
+Episode titles/descriptions come from episodes/<stem>.txt if present.
+Stems: <date> (morning, 5:00am AZ), <date>-midday (10:00am), <date>-eod (2:45pm).
 """
 import os, sys, subprocess, datetime, html
 from email.utils import format_datetime
@@ -12,9 +13,16 @@ BASE = "https://ch4otc-sudo.github.io/morning-brief"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 EP = os.path.join(ROOT, "episodes")
 AZ = ZoneInfo("America/Phoenix")
-keep = int(sys.argv[1]) if len(sys.argv) > 1 else 14
+keep = int(sys.argv[1]) if len(sys.argv) > 1 else 42
 
-eps = sorted((f for f in os.listdir(EP) if f.endswith(".mp3")), reverse=True)
+# Publish time (Arizona) and sort order for each episode type, keyed by stem suffix.
+SLOTS = {"": (5, 0, 0), "-midday": (10, 0, 1), "-eod": (14, 45, 2)}
+
+def slot(stem):
+    return SLOTS.get(stem[10:], (5, 0, 0))
+
+eps = sorted((f for f in os.listdir(EP) if f.endswith(".mp3")),
+             key=lambda f: (f[:10], slot(f[:-4])[2]), reverse=True)
 for old in eps[keep:]:
     for ext in (".mp3", ".txt"):
         p = os.path.join(EP, old[:-4] + ext)
@@ -32,8 +40,10 @@ items = []
 for f in eps:
     stem = f[:-4]                      # e.g. 2026-12-01 or 2026-12-01-test
     path = os.path.join(EP, f)
-    day = datetime.datetime.strptime(stem[:10], "%Y-%m-%d").replace(hour=5, tzinfo=AZ)
-    title = "Morning Brief: " + day.strftime("%A, %B %-d")
+    hh, mm, _ = slot(stem)
+    day = datetime.datetime.strptime(stem[:10], "%Y-%m-%d").replace(hour=hh, minute=mm, tzinfo=AZ)
+    label = {"-midday": "Midday Check", "-eod": "End of Day"}.get(stem[10:], "Morning Brief")
+    title = label + ": " + day.strftime("%A, %B %-d")
     desc = "Markets, futures, and world news for the day."
     meta = os.path.join(EP, stem + ".txt")
     if os.path.exists(meta):
