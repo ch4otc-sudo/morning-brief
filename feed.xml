@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:05:16 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:25:11 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Saturday, December 5</title>
+      <description>A Friday AI selloff erases the week&#x27;s gains as jobs disappoint, bitcoin breaks fifty thousand, and an F-16 goes down near Hormuz ahead of a Fed week.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-05.mp3" length="4680237" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-05-4680237</guid>
+      <pubDate>Sat, 05 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:13:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Friday, December 4</title>
       <description>Tech futures slide on an OpenAI revenue report ahead of the November jobs report, with oil, Hormuz, Ukraine and the Fed in focus.</description>
