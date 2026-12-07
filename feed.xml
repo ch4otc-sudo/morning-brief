@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:38:50 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:46:28 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Monday, December 7</title>
+      <description>Stocks slide at midday as Nvidia, chipmakers and Tesla drag the S&amp;P 500 below 7,250 ahead of Wednesday&#x27;s Fed decision, while quantum names hold early gains.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-07-midday.mp3" length="991245" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-07-midday-991245</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Monday, December 7</title>
       <description>A cautious start to Fed week as Nvidia&#x27;s late filing weighs on chips, quantum stocks try to rebound on encryption headlines, and oil holds near ninety-three dollars amid Gulf tensions.</description>
