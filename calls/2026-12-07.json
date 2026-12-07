@@ -1,0 +1,7 @@
+{"date": "2026-12-07", "made_at_az": "04:30",
+ "sp500": {"prior_close": 7297.07, "futures_pct": -0.05, "direction": "flat", "close_range": [7250, 7340], "support": [7250, 7200], "resistance": [7365, 7400], "confidence": "low"},
+ "nasdaq": {"prior_close": 24186.78, "futures_pct": -0.3, "direction": "lower", "close_range": [23900, 24250], "support": [24000, 23800], "resistance": [24400, 24775], "confidence": "low"},
+ "leaders": ["health care", "cybersecurity", "energy"],
+ "laggards": ["semiconductors", "AI infrastructure", "crypto-linked stocks"],
+ "qbts": {"prior_close": 9.51, "premarket": 9.93, "direction": "higher", "close_range": [9.40, 10.30], "support": [9.43, 9.00, 8.80], "resistance": [10.00, 10.64, 11.40], "confidence": "low", "thesis": "Quantum names rebound on post-quantum encryption headlines and UK peer contracts, but a soft Nasdaq and Friday's heavy-volume reversal cap gains below the mid-tens."},
+ "invalidation": "A broad chip rebound that lifts the S&P 500 back above its 200-day average near 7,365, or a break below 7,250 on renewed AI and Nvidia selling, would undercut these calls."}

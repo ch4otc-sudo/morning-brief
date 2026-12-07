@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:42:51 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:38:50 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Monday, December 7</title>
+      <description>A cautious start to Fed week as Nvidia&#x27;s late filing weighs on chips, quantum stocks try to rebound on encryption headlines, and oil holds near ninety-three dollars amid Gulf tensions.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-07.mp3" length="5190429" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-07-5190429</guid>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:14:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Sunday, December 6</title>
       <description>A week-ahead look at a near-certain Fed hike, November inflation, Broadcom earnings and a Friday funding deadline, after a chip-led selloff and a wild week for quantum stocks and bitcoin.</description>
