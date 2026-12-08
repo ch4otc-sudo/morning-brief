@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:47:50 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:32:01 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>End of Day: Tuesday, December 8</title>
+      <description>Stocks snapped a two-day slide as Microsoft and the cloud giants led a narrow rally ahead of Wednesday&#x27;s Fed decision, while chips wavered and small caps lagged.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-08-eod.mp3" length="2535213" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-08-eod-2535213</guid>
+      <pubDate>Tue, 08 Dec 2026 14:45:00 -0700</pubDate>
+      <itunes:duration>00:07:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Midday Check: Tuesday, December 8</title>
       <description>Stocks hover near flat at midday as an early chip rebound fades ahead of the Fed decision, with software firmer and D-Wave Quantum lower after announcing a defense acquisition.</description>
