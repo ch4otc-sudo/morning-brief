@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:36:16 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:40:19 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Tuesday, December 8</title>
+      <description>Futures bounce after two tech sell-offs as the Fed opens a meeting expected to end in a rate hike, with a Friday funding deadline in Washington and tension in the Strait of Hormuz.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-08.mp3" length="4728909" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-08-4728909</guid>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:13:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Monday, December 7</title>
       <description>Stocks slide as Nvidia&#x27;s delayed filing and Tesla&#x27;s collapsed SpaceX merger talks hit tech, with the S and P 500 down about one percent ahead of this week&#x27;s Fed decision.</description>
