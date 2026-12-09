@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:42:07 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:47:22 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Wednesday, December 9</title>
+      <description>Stocks hold roughly flat ahead of the Fed decision as chips and bitcoin rally, defying a softer morning setup.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-09-midday.mp3" length="984621" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-09-midday-984621</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Wednesday, December 9</title>
       <description>Futures slip as chip stocks wobble again ahead of an expected Fed rate hike and a closely watched dot plot, with Broadcom earnings after the bell and a Friday funding deadline in Washington.</description>
