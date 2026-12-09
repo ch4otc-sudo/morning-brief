@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:32:01 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:42:07 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Wednesday, December 9</title>
+      <description>Futures slip as chip stocks wobble again ahead of an expected Fed rate hike and a closely watched dot plot, with Broadcom earnings after the bell and a Friday funding deadline in Washington.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-09.mp3" length="5158893" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-09-5158893</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:14:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Tuesday, December 8</title>
       <description>Stocks snapped a two-day slide as Microsoft and the cloud giants led a narrow rally ahead of Wednesday&#x27;s Fed decision, while chips wavered and small caps lagged.</description>

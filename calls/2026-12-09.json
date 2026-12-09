@@ -1,0 +1,7 @@
+{"date": "2026-12-09", "made_at_az": "04:35",
+ "sp500": {"prior_close": 7257.08, "futures_pct": -0.5, "direction": "lower", "close_range": [7175, 7265], "support": [7200, 7155, 7090], "resistance": [7300, 7365, 7400], "confidence": "low"},
+ "nasdaq": {"prior_close": 24026.11, "futures_pct": -1.0, "direction": "lower", "close_range": [23650, 24020], "support": [23800, 23500], "resistance": [24000, 24200], "confidence": "low"},
+ "leaders": ["consumer staples", "utilities", "aerospace and defense"],
+ "laggards": ["semiconductors", "consumer discretionary"],
+ "qbts": {"prior_close": 9.72, "premarket": 9.48, "direction": "lower", "close_range": [9.15, 9.75], "support": [9.33, 9.00, 8.75, 8.50], "resistance": [10.00, 10.19, 10.65, 11.28], "confidence": "low", "thesis": "Speculative tech stays heavy into a Fed hike and a dot plot that may signal more 2027 tightening, so the stock drifts lower but holds above nine dollars after fading its Davidson acquisition pop."},
+ "invalidation": "A dot plot showing little further 2027 tightening and a calm Warsh press conference that carries the S&P 500 back above 7,300 by the close would break these lower calls."}
