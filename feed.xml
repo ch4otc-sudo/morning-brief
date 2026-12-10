@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:45:43 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:36:16 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>End of Day: Thursday, December 10</title>
+      <description>Stocks suffered their worst day in weeks as an in-line inflation report and a paused data-centre project fed doubts about AI spending, with the S&amp;P 500, Nasdaq and Dow each down about three percent.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-10-eod.mp3" length="2534637" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-10-eod-2534637</guid>
+      <pubDate>Thu, 10 Dec 2026 14:45:00 -0700</pubDate>
+      <itunes:duration>00:07:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Midday Check: Thursday, December 10</title>
       <description>Stocks slide at midday as rate worries and AI financing jitters push the S&amp;P 500 down about 1.9% and the Dow down more than 1,000 points.</description>
