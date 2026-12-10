@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:35:43 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:39:44 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Thursday, December 10</title>
+      <description>Futures slip as Nvidia discloses legal and export-control risks while Broadcom shines, with the November CPI report, a Friday funding deadline and Gulf shipping attacks in focus.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-10.mp3" length="4924029" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-10-4924029</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:13:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Wednesday, December 9</title>
       <description>The Fed hiked and signaled two more increases in 2027, stocks slid then recovered to close flat as yields fell, and Broadcom beat after the bell.</description>

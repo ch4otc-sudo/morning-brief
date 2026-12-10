@@ -1,0 +1,7 @@
+{"date": "2026-12-10", "made_at_az": "04:35",
+ "sp500": {"prior_close": 7258.07, "futures_pct": -0.7, "direction": "lower", "close_range": [7160, 7260], "support": [7200, 7155, 7090], "resistance": [7265, 7300, 7365], "confidence": "low"},
+ "nasdaq": {"prior_close": 24063.38, "futures_pct": -1.1, "direction": "lower", "close_range": [23650, 24050], "support": [23800, 23500], "resistance": [24000, 24200], "confidence": "low"},
+ "leaders": ["energy", "aerospace and defense", "utilities"],
+ "laggards": ["software", "crypto-linked stocks", "megacap tech"],
+ "qbts": {"prior_close": 9.97, "premarket": null, "direction": "lower", "close_range": [9.40, 10.10], "support": [9.57, 9.33, 9.00], "resistance": [10.00, 10.27, 10.65, 11.01], "confidence": "low", "thesis": "With Nasdaq futures down about 1% on Nvidia's legal disclosures and crypto-linked names softer, speculative tech gives back part of Wednesday's gain unless a soft CPI sparks a high-beta rebound; prior close is approximate and no reliable premarket print was found."},
+ "invalidation": "A soft core CPI reading that pulls the 10-year yield below 4.9% and carries the S&P 500 back above 7,265 by the close would break these lower calls."}
