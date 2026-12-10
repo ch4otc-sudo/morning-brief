@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:39:44 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:45:43 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Thursday, December 10</title>
+      <description>Stocks slide at midday as rate worries and AI financing jitters push the S&amp;P 500 down about 1.9% and the Dow down more than 1,000 points.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-10-midday.mp3" length="983037" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-10-midday-983037</guid>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Thursday, December 10</title>
       <description>Futures slip as Nvidia discloses legal and export-control risks while Broadcom shines, with the November CPI report, a Friday funding deadline and Gulf shipping attacks in focus.</description>
