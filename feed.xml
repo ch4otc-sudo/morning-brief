@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:35:24 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:51:29 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Friday, December 11</title>
+      <description>Stocks rebound from Thursday&#x27;s rout as oil sinks about six percent, lifting the S&amp;P 500 above 7,100 and the Nasdaq about 1.5 percent ahead of afternoon Fed remarks.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-11-midday.mp3" length="998157" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-11-midday-998157</guid>
+      <pubDate>Fri, 11 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Friday, December 11</title>
       <description>Futures extend the AI-financing selloff after a 3% rout, with Fed speakers, options expiry, a midnight funding deadline and Israel&#x27;s new prime minister in focus.</description>
