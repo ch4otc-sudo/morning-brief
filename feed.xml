@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:51:29 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:35:06 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>End of Day: Friday, December 11</title>
+      <description>Stocks steadied after Thursday&#x27;s rout as a six percent slide in oil and a chip rebound lifted the Nasdaq about one percent, though the S&amp;P 500 faded to a small gain and all three major indexes logged a losing week.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-11-eod.mp3" length="2498349" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-11-eod-2498349</guid>
+      <pubDate>Fri, 11 Dec 2026 14:45:00 -0700</pubDate>
+      <itunes:duration>00:06:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Midday Check: Friday, December 11</title>
       <description>Stocks rebound from Thursday&#x27;s rout as oil sinks about six percent, lifting the S&amp;P 500 above 7,100 and the Nasdaq about 1.5 percent ahead of afternoon Fed remarks.</description>
