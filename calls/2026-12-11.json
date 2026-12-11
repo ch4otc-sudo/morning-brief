@@ -1,0 +1,7 @@
+{"date": "2026-12-11", "made_at_az": "04:25",
+ "sp500": {"prior_close": 7046.57, "futures_pct": -0.5, "direction": "lower", "close_range": [6930, 7060], "support": [7000, 6950, 6900], "resistance": [7100, 7250], "confidence": "low"},
+ "nasdaq": {"prior_close": 23334.34, "futures_pct": -0.7, "direction": "lower", "close_range": [23000, 23400], "support": [23000, 22800], "resistance": [23600, 24000], "confidence": "low"},
+ "leaders": ["consumer staples", "health care", "utilities"],
+ "laggards": ["semiconductors and AI infrastructure", "energy", "neocloud and data-center names"],
+ "qbts": {"prior_close": 9.24, "premarket": 9.00, "direction": "lower", "close_range": [8.60, 9.45], "support": [9.00, 8.76, 8.50], "resistance": [9.50, 10.00, 10.22, 11.00], "confidence": "low", "thesis": "After a 7% drop that closed near the day's low and a further after-hours slip to about $9.00, the stock likely stays heavy with Nasdaq futures lower on AI financing stress; the premarket figure is the after-hours indication, not a confirmed premarket quote."},
+ "invalidation": "A dovish tone from Goolsbee or Waller or an early bid in chip stocks that lifts the S&P 500 back above 7,100 by the close would break these lower calls."}
