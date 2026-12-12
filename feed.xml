@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:35:06 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:36:11 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Saturday, December 12</title>
+      <description>A Fed hike and AI financing jitters push the S&amp;P 500 down three percent on the week to the edge of a correction, oil slides to a four-month low, D-Wave drops about nine percent, and Israel swears in a new prime minister.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-12.mp3" length="4431405" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-12-4431405</guid>
+      <pubDate>Sat, 12 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:12:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Friday, December 11</title>
       <description>Stocks steadied after Thursday&#x27;s rout as a six percent slide in oil and a chip rebound lifted the Nasdaq about one percent, though the S&amp;P 500 faded to a small gain and all three major indexes logged a losing week.</description>
