@@ -1,0 +1,7 @@
+{"date": "2026-12-14", "made_at_az": "04:30",
+ "sp500": {"prior_close": 7066.17, "futures_pct": 0.2, "direction": "higher", "close_range": [7030, 7120], "support": [7037, 7000, 6970], "resistance": [7100, 7155, 7250], "confidence": "low"},
+ "nasdaq": {"prior_close": 23587.96, "futures_pct": -0.1, "direction": "flat", "close_range": [23350, 23800], "support": [23334, 23000], "resistance": [23800, 24000], "confidence": "low"},
+ "leaders": ["energy", "financials", "health care"],
+ "laggards": ["semiconductors", "AI infrastructure and neocloud names", "airlines"],
+ "qbts": {"prior_close": 8.64, "premarket": 8.64, "direction": "flat", "close_range": [8.30, 9.05], "support": [8.63, 8.50, 8.00], "resistance": [9.00, 9.24, 9.50, 10.00], "confidence": "low", "thesis": "After a 6.5% slide to the week's low and a 16% drop from midweek highs, the stock sits on its 20-day average with no fresh company news, so it likely chops around $8.64 while chip-export headlines and Oracle's report after the close set the tone; the premarket figure repeats the prior close because no confirmed premarket quote was available."},
+ "invalidation": "A broad chip selloff on export-crackdown headlines that drags the S&P 500 back below 7,037 and the correction line, or a fresh Iran escalation that spikes oil and the VIX, would break these calls."}
