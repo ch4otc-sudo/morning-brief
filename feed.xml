@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:38:54 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:47:21 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Monday, December 14</title>
+      <description>Stocks run ahead of the morning calls as chip makers lead a tech rebound into Oracle earnings, while oil firms on Iran remarks and gold and bitcoin slip.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-14-midday.mp3" length="958125" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-14-midday-958125</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Monday, December 14</title>
       <description>Stocks sit just above correction territory as Oracle earnings test the AI spending story, chip-export pressure builds in Washington, Iran rhetoric lifts oil off its lows, and the G20 opens in Miami.</description>
