@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:47:21 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:36:34 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>End of Day: Monday, December 14</title>
+      <description>Stocks reversed an early rally to close about one percent lower as banks and chipmakers lagged, while Oracle rose after hours on stronger-than-expected results.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-14-eod.mp3" length="2496045" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-14-eod-2496045</guid>
+      <pubDate>Mon, 14 Dec 2026 14:45:00 -0700</pubDate>
+      <itunes:duration>00:06:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Midday Check: Monday, December 14</title>
       <description>Stocks run ahead of the morning calls as chip makers lead a tech rebound into Oracle earnings, while oil firms on Iran remarks and gold and bitcoin slip.</description>
