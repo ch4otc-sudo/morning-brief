@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:37:03 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:47:34 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Tuesday, December 15</title>
+      <description>Stocks gave back early gains after hotter-than-expected core producer prices, with Oracle surging on results, bitcoin sliding and D-Wave Quantum firmer ahead of remarks from New York Fed President John Williams.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-15-midday.mp3" length="1007805" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-15-midday-1007805</guid>
+      <pubDate>Tue, 15 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Tuesday, December 15</title>
       <description>Futures rise on Oracle results after a second straight reversal lower, with November producer prices, two Fed speakers and a Trump-Xi meeting at the G20 in focus.</description>
