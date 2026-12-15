@@ -1,0 +1,7 @@
+{"date": "2026-12-15", "made_at_az": "04:30",
+ "sp500": {"prior_close": 6984.58, "futures_pct": 0.6, "direction": "higher", "close_range": [6960, 7060], "support": [6970, 6950, 6900], "resistance": [7000, 7040, 7113], "confidence": "low"},
+ "nasdaq": {"prior_close": 23308.75, "futures_pct": 0.7, "direction": "higher", "close_range": [23200, 23600], "support": [23200, 23000], "resistance": [23600, 23800], "confidence": "low"},
+ "leaders": ["cloud and software", "gold miners", "utilities"],
+ "laggards": ["semiconductors", "crypto-linked stocks", "banks"],
+ "qbts": {"prior_close": 8.62, "premarket": 8.62, "direction": "flat", "close_range": [8.20, 9.10], "support": [8.50, 8.30, 8.00], "resistance": [9.00, 9.18, 9.50, 10.00], "confidence": "low", "thesis": "After a near-unchanged session on light volume, the stock sits on its 20-day average with no fresh company news, so it likely tracks the Nasdaq in a range while new quantum export controls taking effect today act as a mild sentiment headwind; the premarket figure repeats the prior close because no confirmed premarket quote was available."},
+ "invalidation": "A hot November PPI print, or a third straight afternoon reversal that drags the S&P 500 back below 6,970, would break these calls."}
