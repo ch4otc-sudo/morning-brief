@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:47:55 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:35:48 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>End of Day: Wednesday, December 16</title>
+      <description>Chipmakers led a late rally that lifted the S&amp;P 500 about 1.2% and the Nasdaq about 1.5%, with D-Wave Quantum slipping after its first gate-model sale and Micron and Nike reports ahead on Thursday.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-16-eod.mp3" length="2460045" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-16-eod-2460045</guid>
+      <pubDate>Wed, 16 Dec 2026 14:45:00 -0700</pubDate>
+      <itunes:duration>00:06:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Midday Check: Wednesday, December 16</title>
       <description>A chip-led rebound lifts the Nasdaq while the Dow lags, as flat headline retail sales, a firm control group and a strong dollar keep rate worries in play.</description>
