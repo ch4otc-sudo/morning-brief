@@ -1,0 +1,7 @@
+{"date": "2026-12-16", "made_at_az": "04:50",
+ "sp500": {"prior_close": 6893.46, "futures_pct": 0.7, "direction": "higher", "close_range": [6860, 6980], "support": [6850, 6800, 6740], "resistance": [6910, 6970, 7000], "confidence": "low"},
+ "nasdaq": {"prior_close": 23106.43, "futures_pct": 1.1, "direction": "higher", "close_range": [23000, 23450], "support": [23000, 22800], "resistance": [23200, 23400, 23600], "confidence": "low"},
+ "leaders": ["semiconductors", "cloud and software", "AI infrastructure"],
+ "laggards": ["crypto-linked stocks", "homebuilders", "health care"],
+ "qbts": {"prior_close": 8.76, "premarket": 8.91, "direction": "higher", "close_range": [8.60, 9.30], "support": [8.50, 8.30, 8.00], "resistance": [9.12, 9.50, 10.00], "confidence": "low", "thesis": "After a light-volume sympathy gain with quantum peers, the stock is indicated about 1.7% higher on thin premarket trade and should track the chip-led Nasdaq bounce with extra beta, capped near the prior-day high of 9.12 unless volume expands."},
+ "invalidation": "A hot November retail sales print or hawkish Bowman remarks that push the ten-year yield above 4.9% and drag the S&P 500 back below 6,850 would break these calls."}

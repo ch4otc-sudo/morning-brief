@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:31:52 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:38:47 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Wednesday, December 16</title>
+      <description>Futures bounce on a chip rebound after stocks hit their lowest close since April, with November retail sales, a Fed speaker and Lennar results in focus.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-16.mp3" length="4928205" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-16-4928205</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:13:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Tuesday, December 15</title>
       <description>Stocks reversed lower after hot core producer prices and hawkish Fed comments, with the Dow erasing its 2026 gain, tech entering a bear market and Oracle surging on results.</description>
