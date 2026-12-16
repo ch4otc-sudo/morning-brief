@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:38:47 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:47:55 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Wednesday, December 16</title>
+      <description>A chip-led rebound lifts the Nasdaq while the Dow lags, as flat headline retail sales, a firm control group and a strong dollar keep rate worries in play.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-16-midday.mp3" length="988797" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-16-midday-988797</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Wednesday, December 16</title>
       <description>Futures bounce on a chip rebound after stocks hit their lowest close since April, with November retail sales, a Fed speaker and Lennar results in focus.</description>
