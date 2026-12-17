@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:48:05 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:35:36 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>End of Day: Thursday, December 17</title>
+      <description>Chip stocks led a broad relief rally as the S&amp;P 500 gained about 3.2% and the Nasdaq about 4.1% after a benign chip-export hearing and a run of AI deals, while Micron slipped after hours despite beating estimates.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-17-eod.mp3" length="2494029" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-17-eod-2494029</guid>
+      <pubDate>Thu, 17 Dec 2026 14:45:00 -0700</pubDate>
+      <itunes:duration>00:06:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Midday Check: Thursday, December 17</title>
       <description>A chip-led rally carries U.S. stocks well above this morning&#x27;s expectations as Treasury yields push toward five percent ahead of Micron&#x27;s results after the close.</description>
