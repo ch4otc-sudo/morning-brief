@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:35:48 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:45:35 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Thursday, December 17</title>
+      <description>Futures extend a chip-led rebound ahead of Bank of England and ECB rate decisions, a Senate hearing on chip exports, and Micron results after the close.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-17.mp3" length="4846269" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-17-4846269</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:13:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Wednesday, December 16</title>
       <description>Chipmakers led a late rally that lifted the S&amp;P 500 about 1.2% and the Nasdaq about 1.5%, with D-Wave Quantum slipping after its first gate-model sale and Micron and Nike reports ahead on Thursday.</description>

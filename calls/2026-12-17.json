@@ -1,0 +1,7 @@
+{"date": "2026-12-17", "made_at_az": "04:50",
+ "sp500": {"prior_close": 6974.08, "futures_pct": 1.1, "direction": "higher", "close_range": [6980, 7100], "support": [6970, 6900, 6850], "resistance": [7000, 7035, 7100], "confidence": "medium"},
+ "nasdaq": {"prior_close": 23448.50, "futures_pct": 1.7, "direction": "higher", "close_range": [23500, 23950], "support": [23400, 23200, 23000], "resistance": [23600, 23800, 24000], "confidence": "medium"},
+ "leaders": ["semiconductors", "AI infrastructure", "large-cap tech"],
+ "laggards": ["consumer staples", "utilities", "real estate"],
+ "qbts": {"prior_close": 8.69, "premarket": 8.90, "direction": "higher", "close_range": [8.55, 9.35], "support": [8.50, 8.30, 8.00], "resistance": [9.00, 9.23, 9.50], "confidence": "low", "thesis": "Indicated about 2.4% higher after fading its gate-model sale pop, the stock should track a chip-led Nasdaq gap higher with extra beta, though a failure to reclaim the 9.23 prior-day high would leave it vulnerable to another fade."},
+ "invalidation": "Hawkish surprises from the ECB or Bank of England or hot US data that push the ten-year yield toward 5%, or tighter chip-export signals from the Lutnick hearing, dragging the S&P 500 back below 6,950 would break these calls."}
