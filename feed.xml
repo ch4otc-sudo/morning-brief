@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:45:35 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:48:05 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Thursday, December 17</title>
+      <description>A chip-led rally carries U.S. stocks well above this morning&#x27;s expectations as Treasury yields push toward five percent ahead of Micron&#x27;s results after the close.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-17-midday.mp3" length="987069" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-17-midday-987069</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Thursday, December 17</title>
       <description>Futures extend a chip-led rebound ahead of Bank of England and ECB rate decisions, a Senate hearing on chip exports, and Micron results after the close.</description>
