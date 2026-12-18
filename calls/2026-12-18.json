@@ -1,0 +1,7 @@
+{"date": "2026-12-18", "made_at_az": "04:40",
+ "sp500": {"prior_close": 7196.60, "futures_pct": -0.25, "direction": "lower", "close_range": [7110, 7200], "support": [7150, 7100, 7037], "resistance": [7200, 7258, 7300], "confidence": "low"},
+ "nasdaq": {"prior_close": 24420.18, "futures_pct": -0.5, "direction": "lower", "close_range": [24050, 24430], "support": [24250, 24000, 23800], "resistance": [24420, 24600, 24800], "confidence": "low"},
+ "leaders": ["software and megacap platforms", "health care", "energy"],
+ "laggards": ["semiconductors and memory", "consumer discretionary", "crypto-linked stocks"],
+ "qbts": {"prior_close": 9.32, "premarket": null, "direction": "lower", "close_range": [8.80, 9.45], "support": [9.00, 8.69, 8.50], "resistance": [9.52, 10.00, 10.28], "confidence": "low", "thesis": "After a 7% short-covering pop on light volume, the stock should give back part of the gain as Micron drags chips and the Nasdaq lower, with 9.00 the line that separates a pause from a fade toward 8.70."},
+ "invalidation": "A quick chip recovery that carries the S&P 500 back above 7,220 on quad-witching flows would break these calls."}
