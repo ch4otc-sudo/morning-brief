@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:51:53 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:46:35 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Friday, December 18</title>
+      <description>Stocks shrug off a Micron-led chip slide as money rotates into software and the Dow, with quadruple witching and index rebalances set to steer the close.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-18-midday.mp3" length="949053" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-18-midday-949053</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Friday, December 18</title>
       <description>Futures ease after a chip-led surge as Micron slips despite a beat, the Bank of Japan lifts rates to a 31-year high, and quadruple witching lands on Wall Street.</description>
