@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:42:11 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:41:47 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Sunday, December 20</title>
+      <description>A look ahead to the Christmas-shortened week: stocks ride a three-day rally into Wednesday&#x27;s PCE inflation test, Gulf tanker attacks hang over the Sunday futures open, and D-Wave Quantum comes off a twenty percent week.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-20.mp3" length="5134989" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-20-5134989</guid>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:14:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Saturday, December 19</title>
       <description>A weekend recap: the Nasdaq jumps five and a half percent in a sharp late-week rebound, central banks keep tightening, D-Wave Quantum gains about twenty percent, and inflation data headline a holiday-shortened week.</description>
