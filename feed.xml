@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:47:25 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:32:19 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>End of Day: Monday, December 21</title>
+      <description>Stocks posted a fourth straight gain as communication services led and chipmakers lagged, with the S and P 500 up about 0.6 percent and the Nasdaq closing just above 25,000.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-21-eod.mp3" length="2324253" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-21-eod-2324253</guid>
+      <pubDate>Mon, 21 Dec 2026 14:45:00 -0700</pubDate>
+      <itunes:duration>00:06:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Midday Check: Monday, December 21</title>
       <description>Stocks hold modest gains led by communication services as the ten-year Treasury yield tops five percent, chip equipment makers slip on export-control legislation, and D-Wave Quantum trades inside its expected range.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-02-4108989</guid>
       <pubDate>Wed, 02 Dec 2026 05:00:00 -0700</pubDate>
       <itunes:duration>00:11:24</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief: Tuesday, December 1</title>
-      <description>Stocks close a rough November on a tech-led rally as the ten-year yield nears five percent, with ISM, job openings and Nvidia on Capitol Hill in focus.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-01.mp3" length="4175517" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-01-4175517</guid>
-      <pubDate>Tue, 01 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:11:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
