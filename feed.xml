@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:50:10 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:48:35 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Tuesday, December 22</title>
+      <description>Stocks soften at midday as a China chip export bill hits semiconductors, consumer confidence slumps and oil climbs, with a twenty-year bond auction ahead.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-22-midday.mp3" length="990381" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-22-midday-990381</guid>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Tuesday, December 22</title>
       <description>Chip stocks slide premarket as Congress sends China AI chip export curbs to the President, ending a four-day rally, while Iran strikes at a U.S. base in Kuwait lift oil ahead of the twenty-year bond auction and Wednesday inflation data.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-04-4024749</guid>
       <pubDate>Fri, 04 Dec 2026 05:00:00 -0700</pubDate>
       <itunes:duration>00:11:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief: Thursday, December 3</title>
-      <description>Futures slip as Hormuz fighting intensifies, bitcoin hits a two-year low, and markets await jobless claims, services data and Nvidia CEO Jensen Huang&#x27;s Senate testimony.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-03.mp3" length="4253565" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-03-4253565</guid>
-      <pubDate>Thu, 03 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:11:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
