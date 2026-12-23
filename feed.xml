@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:35:00 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:50:20 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Wednesday, December 23</title>
+      <description>Stocks steady after chip export curbs snapped a four-day rally, with oil easing on Iran comments and November PCE inflation, GDP and jobless claims due before the open.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-23.mp3" length="4658205" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-23-4658205</guid>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:12:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Tuesday, December 22</title>
       <description>Chip stocks slid on a House-passed export-control bill and an Nvidia credit downgrade, snapping the S&amp;P 500&#x27;s four-day winning streak while energy and most other sectors rose.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-06-4823949</guid>
       <pubDate>Sun, 06 Dec 2026 05:00:00 -0700</pubDate>
       <itunes:duration>00:13:23</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief: Saturday, December 5</title>
-      <description>A Friday AI selloff erases the week&#x27;s gains as jobs disappoint, bitcoin breaks fifty thousand, and an F-16 goes down near Hormuz ahead of a Fed week.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-05.mp3" length="4680237" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-05-4680237</guid>
-      <pubDate>Sat, 05 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:13:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
