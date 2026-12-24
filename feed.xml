@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:52:39 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:34:26 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>End of Day: Thursday, December 24</title>
+      <description>Stocks rose into the Christmas Eve early close as the extended US-China trade truce lifted every sector, while chip stocks slipped after the President said he will sign the chip export bill.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-24-eod.mp3" length="2515629" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-24-eod-2515629</guid>
+      <pubDate>Thu, 24 Dec 2026 14:45:00 -0700</pubDate>
+      <itunes:duration>00:06:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Midday Check: Thursday, December 24</title>
       <description>Stocks run ahead of a flat call into the Christmas Eve early close as the extended US-China trade truce lifts tech and industrials, with the chip export bill decision the one to watch.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-08-midday-1046541</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:02:54</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief: Tuesday, December 8</title>
-      <description>Futures bounce after two tech sell-offs as the Fed opens a meeting expected to end in a rate hike, with a Friday funding deadline in Washington and tension in the Strait of Hormuz.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-08.mp3" length="4728909" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-08-4728909</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:13:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
