@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:45:07 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:52:39 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Thursday, December 24</title>
+      <description>Stocks run ahead of a flat call into the Christmas Eve early close as the extended US-China trade truce lifts tech and industrials, with the chip export bill decision the one to watch.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-24-midday.mp3" length="1004637" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-24-midday-1004637</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Thursday, December 24</title>
       <description>Stocks edge higher before a Christmas Eve half-day after a tech-led rally and a US-China trade truce extension, with the chip export bill, five percent Treasury yields and Gulf oil risks in focus.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-08-4728909</guid>
       <pubDate>Tue, 08 Dec 2026 05:00:00 -0700</pubDate>
       <itunes:duration>00:13:08</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>End of Day: Monday, December 7</title>
-      <description>Stocks slide as Nvidia&#x27;s delayed filing and Tesla&#x27;s collapsed SpaceX merger talks hit tech, with the S and P 500 down about one percent ahead of this week&#x27;s Fed decision.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-07-eod.mp3" length="2467245" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-07-eod-2467245</guid>
-      <pubDate>Mon, 07 Dec 2026 14:45:00 -0700</pubDate>
-      <itunes:duration>00:06:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
