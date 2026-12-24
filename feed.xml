@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:36:00 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:45:07 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Thursday, December 24</title>
+      <description>Stocks edge higher before a Christmas Eve half-day after a tech-led rally and a US-China trade truce extension, with the chip export bill, five percent Treasury yields and Gulf oil risks in focus.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-24.mp3" length="4975005" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-24-4975005</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:13:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Wednesday, December 23</title>
       <description>Stocks rose as chip and AI names rebounded despite hot core PCE inflation, oil fell 3.5 percent, quantum stocks slid again and the U.S. and China extended their trade truce.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-07-eod-2467245</guid>
       <pubDate>Mon, 07 Dec 2026 14:45:00 -0700</pubDate>
       <itunes:duration>00:06:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Midday Check: Monday, December 7</title>
-      <description>Stocks slide at midday as Nvidia, chipmakers and Tesla drag the S&amp;P 500 below 7,250 ahead of Wednesday&#x27;s Fed decision, while quantum names hold early gains.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-07-midday.mp3" length="991245" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-07-midday-991245</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 -0700</pubDate>
-      <itunes:duration>00:02:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
