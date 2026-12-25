@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:34:26 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:42:46 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Friday, December 25</title>
+      <description>A Christmas Day holiday edition: US markets are closed after a Christmas Eve rally capped a second weekly gain, with the chip export bill, Fed minutes, a Ukraine truce and Gulf oil risks set up for next week.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-25.mp3" length="4237293" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-25-4237293</guid>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:11:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Thursday, December 24</title>
       <description>Stocks rose into the Christmas Eve early close as the extended US-China trade truce lifted every sector, while chip stocks slipped after the President said he will sign the chip export bill.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-08-eod-2535213</guid>
       <pubDate>Tue, 08 Dec 2026 14:45:00 -0700</pubDate>
       <itunes:duration>00:07:02</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Midday Check: Tuesday, December 8</title>
-      <description>Stocks hover near flat at midday as an early chip rebound fades ahead of the Fed decision, with software firmer and D-Wave Quantum lower after announcing a defense acquisition.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-08-midday.mp3" length="1046541" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-08-midday-1046541</guid>
-      <pubDate>Tue, 08 Dec 2026 10:00:00 -0700</pubDate>
-      <itunes:duration>00:02:54</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
