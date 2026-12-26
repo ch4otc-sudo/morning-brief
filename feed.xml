@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:42:46 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:40:25 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Saturday, December 26</title>
+      <description>A weekend recap: stocks notched a second straight weekly gain as chips lagged and energy led, quantum stocks gave back gains, and the chip export bill, Gulf shipping, Ukraine and Cuba set the tone for the new year.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-26.mp3" length="4214397" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-26-4214397</guid>
+      <pubDate>Sat, 26 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:11:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Friday, December 25</title>
       <description>A Christmas Day holiday edition: US markets are closed after a Christmas Eve rally capped a second weekly gain, with the chip export bill, Fed minutes, a Ukraine truce and Gulf oil risks set up for next week.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-09-5158893</guid>
       <pubDate>Wed, 09 Dec 2026 05:00:00 -0700</pubDate>
       <itunes:duration>00:14:19</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>End of Day: Tuesday, December 8</title>
-      <description>Stocks snapped a two-day slide as Microsoft and the cloud giants led a narrow rally ahead of Wednesday&#x27;s Fed decision, while chips wavered and small caps lagged.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-08-eod.mp3" length="2535213" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-08-eod-2535213</guid>
-      <pubDate>Tue, 08 Dec 2026 14:45:00 -0700</pubDate>
-      <itunes:duration>00:07:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
