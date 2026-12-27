@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:40:25 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:41:59 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Sunday, December 27</title>
+      <description>A look at the holiday-shortened week ahead: Fed minutes, a New Year&#x27;s Day market closure, the chip export fight with China, tankers near Hormuz, tensions over Cuba, and the quantum stocks heading into January events.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-27.mp3" length="3982269" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-27-3982269</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:11:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Saturday, December 26</title>
       <description>A weekend recap: stocks notched a second straight weekly gain as chips lagged and energy led, quantum stocks gave back gains, and the chip export bill, Gulf shipping, Ukraine and Cuba set the tone for the new year.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-09-midday-978285</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:02:43</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief: Wednesday, December 9</title>
-      <description>Futures slip as chip stocks wobble again ahead of an expected Fed rate hike and a closely watched dot plot, with Broadcom earnings after the bell and a Friday funding deadline in Washington.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-09.mp3" length="5158893" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-09-5158893</guid>
-      <pubDate>Wed, 09 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:14:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
