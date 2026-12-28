@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:41:59 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:46:57 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Monday, December 28</title>
+      <description>Stock futures slip as the chip export bill heads into law without a signature and the US strikes military targets in Havana, with Treasury auctions, Fed minutes and Beijing&#x27;s response in focus.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-28.mp3" length="4567917" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-28-4567917</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:12:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Sunday, December 27</title>
       <description>A look at the holiday-shortened week ahead: Fed minutes, a New Year&#x27;s Day market closure, the chip export fight with China, tankers near Hormuz, tensions over Cuba, and the quantum stocks heading into January events.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-09-eod-2323389</guid>
       <pubDate>Wed, 09 Dec 2026 14:45:00 -0700</pubDate>
       <itunes:duration>00:06:27</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Midday Check: Wednesday, December 9</title>
-      <description>Stocks hold roughly flat ahead of the Fed decision as chips and bitcoin rally, defying a softer morning setup.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-09-midday.mp3" length="978285" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-09-midday-978285</guid>
-      <pubDate>Wed, 09 Dec 2026 10:00:00 -0700</pubDate>
-      <itunes:duration>00:02:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
