@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:46:57 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:45:39 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Monday, December 28</title>
+      <description>Stocks trade modestly lower at midday as chipmakers slide on the China export law and travel names fall after the US strike on Cuba, with rare earth miners rallying and note auctions ahead this afternoon.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-28-midday.mp3" length="988797" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-28-midday-988797</guid>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Monday, December 28</title>
       <description>Stock futures slip as the chip export bill heads into law without a signature and the US strikes military targets in Havana, with Treasury auctions, Fed minutes and Beijing&#x27;s response in focus.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-10-4924029</guid>
       <pubDate>Thu, 10 Dec 2026 05:00:00 -0700</pubDate>
       <itunes:duration>00:13:40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>End of Day: Wednesday, December 9</title>
-      <description>The Fed hiked and signaled two more increases in 2027, stocks slid then recovered to close flat as yields fell, and Broadcom beat after the bell.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-09-eod.mp3" length="2323389" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-09-eod-2323389</guid>
-      <pubDate>Wed, 09 Dec 2026 14:45:00 -0700</pubDate>
-      <itunes:duration>00:06:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
