@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:35:55 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:42:39 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Tuesday, December 29</title>
+      <description>Stock futures hold flat as Cuba cuts ties with Washington after US strikes, oil climbs on Hormuz tanker attacks, and quantum stocks bounce on IonQ index news ahead of a 7-year Treasury auction.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-29.mp3" length="4613709" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-29-4613709</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:12:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Monday, December 28</title>
       <description>Stocks slipped modestly after a US strike on Cuba and as the chip export bill headed into law without a signature, while chip equipment stocks rallied late and crypto-linked names fell with bitcoin.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-10-eod-2534637</guid>
       <pubDate>Thu, 10 Dec 2026 14:45:00 -0700</pubDate>
       <itunes:duration>00:07:02</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Midday Check: Thursday, December 10</title>
-      <description>Stocks slide at midday as rate worries and AI financing jitters push the S&amp;P 500 down about 1.9% and the Dow down more than 1,000 points.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-10-midday.mp3" length="983037" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-10-midday-983037</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 -0700</pubDate>
-      <itunes:duration>00:02:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
