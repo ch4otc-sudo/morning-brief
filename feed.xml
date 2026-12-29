@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:47:08 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:35:45 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>End of Day: Tuesday, December 29</title>
+      <description>Stocks fall for a second day as the ten-year yield tops five percent after a weak seven-year auction, chip and Alphabet shares weigh on the Nasdaq, and energy and quantum computing names gain.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-29-eod.mp3" length="2570205" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-29-eod-2570205</guid>
+      <pubDate>Tue, 29 Dec 2026 14:45:00 -0700</pubDate>
+      <itunes:duration>00:07:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Midday Check: Tuesday, December 29</title>
       <description>Stocks drift slightly lower as travel and chip shares weigh, the ten-year Treasury yield hovers near 5.07 percent ahead of the seven-year auction, and quantum computing names rally.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-11-midday-998157</guid>
       <pubDate>Fri, 11 Dec 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:02:46</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief: Friday, December 11</title>
-      <description>Futures extend the AI-financing selloff after a 3% rout, with Fed speakers, options expiry, a midnight funding deadline and Israel&#x27;s new prime minister in focus.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-11.mp3" length="4733949" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-11-4733949</guid>
-      <pubDate>Fri, 11 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:13:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
