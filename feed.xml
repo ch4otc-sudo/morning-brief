@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:50:15 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:46:56 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Wednesday, December 30</title>
+      <description>Stocks drift lower for a third session ahead of the Fed minutes, with cybersecurity names leading, oil sliding and the ten-year yield near five percent.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-30-midday.mp3" length="985197" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-30-midday-985197</guid>
+      <pubDate>Wed, 30 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Wednesday, December 30</title>
       <description>Stock futures hold flat after two down days as the ten-year yield stays above five percent ahead of the Fed minutes, Cuba cuts ties with Washington, and oil slides despite fresh Gulf tanker attacks.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-12-4431405</guid>
       <pubDate>Sat, 12 Dec 2026 05:00:00 -0700</pubDate>
       <itunes:duration>00:12:18</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>End of Day: Friday, December 11</title>
-      <description>Stocks steadied after Thursday&#x27;s rout as a six percent slide in oil and a chip rebound lifted the Nasdaq about one percent, though the S&amp;P 500 faded to a small gain and all three major indexes logged a losing week.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-11-eod.mp3" length="2498349" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-11-eod-2498349</guid>
-      <pubDate>Fri, 11 Dec 2026 14:45:00 -0700</pubDate>
-      <itunes:duration>00:06:56</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
