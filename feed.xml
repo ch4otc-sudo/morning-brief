@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:46:23 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:46:26 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Midday Check: Thursday, December 31</title>
+      <description>Stocks slide about one percent on the year&#x27;s final day as oil jumps on Iran strike reports and copper soars ahead of a new tariff.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-31-midday.mp3" length="1029549" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-31-midday-1029549</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 -0700</pubDate>
+      <itunes:duration>00:02:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Thursday, December 31</title>
       <description>Stock futures slip on the last trading day of 2026 as a report of possible new U.S. strikes on Iran lifts oil more than five percent and the ten-year yield above 5.1 percent, after hawkish Fed minutes drove a third straight loss.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-14-midday-958125</guid>
       <pubDate>Mon, 14 Dec 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:02:39</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief: Monday, December 14</title>
-      <description>Stocks sit just above correction territory as Oracle earnings test the AI spending story, chip-export pressure builds in Washington, Iran rhetoric lifts oil off its lows, and the G20 opens in Miami.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-14.mp3" length="5093085" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-14-5093085</guid>
-      <pubDate>Mon, 14 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:14:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
