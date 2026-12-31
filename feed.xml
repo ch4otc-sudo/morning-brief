@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:35:41 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:46:23 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Thursday, December 31</title>
+      <description>Stock futures slip on the last trading day of 2026 as a report of possible new U.S. strikes on Iran lifts oil more than five percent and the ten-year yield above 5.1 percent, after hawkish Fed minutes drove a third straight loss.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-31.mp3" length="5297421" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-31-5297421</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 -0700</pubDate>
+      <itunes:duration>00:14:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Wednesday, December 30</title>
       <description>Stocks fell for a third day as Fed minutes pointed to more rate hikes and a hack of Google AI code weighed on big tech, while cybersecurity shares rallied and oil slid.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-14-5093085</guid>
       <pubDate>Mon, 14 Dec 2026 05:00:00 -0700</pubDate>
       <itunes:duration>00:14:08</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief: Sunday, December 13</title>
-      <description>A look ahead at a crowded pre-Christmas week: Oracle and Micron test the AI trade, three central banks lean towards hikes, producer prices and retail sales land, and the S&amp;P 500 sits just above correction territory into triple witching.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-13.mp3" length="4815165" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-13-4815165</guid>
-      <pubDate>Sun, 13 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:13:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
