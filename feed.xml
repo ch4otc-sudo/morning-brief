@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:35:28 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:41:48 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Friday, January 1</title>
+      <description>Markets are closed for New Year&#x27;s Day after stocks ended 2026 with a fourth straight loss as Iran fears lifted oil and the ten-year yield to 5.21 percent, with a jobs-report week and CES ahead.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2027-01-01.mp3" length="4190925" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2027-01-01-4190925</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 -0700</pubDate>
+      <itunes:duration>00:11:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>End of Day: Thursday, December 31</title>
       <description>Stocks ended 2026 with a fourth straight loss as Iran strike reports lifted oil and pushed the ten-year Treasury yield above 5.2 percent, while a new copper tariff sent miners sharply higher.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-15-4818333</guid>
       <pubDate>Tue, 15 Dec 2026 05:00:00 -0700</pubDate>
       <itunes:duration>00:13:23</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>End of Day: Monday, December 14</title>
-      <description>Stocks reversed an early rally to close about one percent lower as banks and chipmakers lagged, while Oracle rose after hours on stronger-than-expected results.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-14-eod.mp3" length="2496045" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-14-eod-2496045</guid>
-      <pubDate>Mon, 14 Dec 2026 14:45:00 -0700</pubDate>
-      <itunes:duration>00:06:55</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
