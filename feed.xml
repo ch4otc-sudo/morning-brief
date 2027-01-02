@@ -6,12 +6,21 @@
     <atom:link href="https://ch4otc-sudo.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <description>David's private daily briefing: markets, futures, and world news.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:41:48 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:41:38 -0700</lastBuildDate>
     <itunes:author>Morning Brief</itunes:author>
     <itunes:image href="https://ch4otc-sudo.github.io/morning-brief/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Brief: Saturday, January 2</title>
+      <description>The weekly edition: stocks fell all four sessions to close 2026 up about six percent, as renewed U.S. and Israeli strikes on Iran set up a tense futures open on Sunday afternoon.</description>
+      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2027-01-02.mp3" length="4661949" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2027-01-02-4661949</guid>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 -0700</pubDate>
+      <itunes:duration>00:12:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Brief: Friday, January 1</title>
       <description>Markets are closed for New Year&#x27;s Day after stocks ended 2026 with a fourth straight loss as Iran fears lifted oil and the ten-year yield to 5.21 percent, with a jobs-report week and CES ahead.</description>
@@ -379,15 +388,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-15-midday-1007805</guid>
       <pubDate>Tue, 15 Dec 2026 10:00:00 -0700</pubDate>
       <itunes:duration>00:02:47</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief: Tuesday, December 15</title>
-      <description>Futures rise on Oracle results after a second straight reversal lower, with November producer prices, two Fed speakers and a Trump-Xi meeting at the G20 in focus.</description>
-      <enclosure url="https://ch4otc-sudo.github.io/morning-brief/episodes/2026-12-15.mp3" length="4818333" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-15-4818333</guid>
-      <pubDate>Tue, 15 Dec 2026 05:00:00 -0700</pubDate>
-      <itunes:duration>00:13:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
